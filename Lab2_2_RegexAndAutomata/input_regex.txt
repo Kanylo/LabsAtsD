@@ -1,0 +1,2 @@
+Here are some test words: 123*E456, invalidWord, 7*E89, 99*E, *E8, 45*E99.
+Delimiter test: 1E2%3E4E5+invalid_9E8E7E6_88+12E34E5%123E
